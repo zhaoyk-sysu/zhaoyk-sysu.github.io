@@ -102,10 +102,8 @@ h1 span { font: 400 .51em/1.3 KaiTi, "Kaiti SC", "Noto Serif SC", serif; color: 
 summary { display: flex; gap: 6px; align-items: center; width: fit-content; list-style: none; color: var(--accent); padding: 5px 0; font-size: 14px; font-weight: 600; }
 summary::-webkit-details-marker { display: none; }
 summary:hover { text-decoration: underline; text-underline-offset: 4px; }
-details[open] summary .icon { transform: rotate(180deg); }
-details[open] .more, details:not([open]) .less { display: none; }
-details { margin-top: 14px; }
-details .news-list { margin-top: 14px; }
+#news details { margin-top: 11px; }
+#news details[open] > summary { display: none; }
 .award-list { display: grid; gap: 13px; }
 .award-list li { grid-template-columns: 1fr auto; }
 .award-list strong { margin-right: 4px; }
