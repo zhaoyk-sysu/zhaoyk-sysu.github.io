@@ -111,6 +111,7 @@
     <section id="news" aria-labelledby="news-heading">
       <h2 class="section-heading" id="news-heading">News</h2>
       <ul class="news-list">
+        <li><time datetime="2026-12">Dec 2026</time><span><a href="https://arxiv.org/pdf/2612.35146">Datum</a> is our initial exploration of robot-use agents (RUAs).</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span>I contributed to <a href="https://x.com/haoqik322/status/2102004927497216103?s=46">DeliveryGym</a> at UC San Diego’s QLab.</span></li>
         <li><time datetime="2026-08">Aug 2026</time><span>Our paper on <a href="https://arxiv.org/abs/2608.22367">Context-Aware Cluster Decoding</a> was accepted to the <strong>EMNLP 2026 Main Conference</strong>.</span></li>
       </ul>
@@ -129,6 +130,25 @@
         <h2 id="pub-heading">Publications</h2>
         <p class="legend">† Equal contribution &nbsp; * Corresponding author</p>
       </div>
+      <article class="paper" id="datum">
+        <div class="venue"><span>arXiv Preprint</span><time class="date" datetime="2026-12">Dec 2026</time></div>
+        <h3><a href="https://arxiv.org/abs/2612.35146" target="_blank" rel="noopener">Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents</a></h3>
+        <p class="authors">Chubin Zhang, Zhibin Wang, He Zhu, Xingrui Yu, <strong>Yikai Zhao</strong>, Yuhan Chen, Bo An, Lingkai Kong<sup>*</sup></p>
+        <div class="paper-detail">
+          <a class="zoom" href="img/datum.png" aria-label="Enlarge figure: Datum training, LIBERO results, and real-world robot control">
+            <img src="img/datum-preview.webp" width="900" height="510" alt="Datum learns from simulated demonstrations and transfers a pick-and-place task to a real robot." loading="lazy">
+          </a>
+          <div>
+            <p>Datum uses simulated demonstrations to post-train vision-language models for robot control. On LIBERO, supervised fine-tuning alone brought Datum-4B close to PEAR-27B’s success rate (74.3% vs. 74.4%) using about 1/880 of PEAR’s estimated training compute.</p>
+            <div class="paper-links">
+              <a href="https://arxiv.org/pdf/2612.35146" target="_blank" rel="noopener">Paper<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a href="https://github.com/bennidict23/Datum-4B" target="_blank" rel="noopener">Code<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+              <a href="https://bennidict23.github.io/Datum-4B/" target="_blank" rel="noopener">Project<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </article>
+
       <article class="paper" id="cacd">
         <div class="venue"><span>EMNLP 2026 · Main Conference</span><time class="date" datetime="2026-08">Aug 2026</time></div>
         <h3><a href="https://arxiv.org/abs/2608.22367" target="_blank" rel="noopener">Context-Aware Cluster Decoding: Semantic Anchor-Driven Coherence in dMLLMs</a></h3>

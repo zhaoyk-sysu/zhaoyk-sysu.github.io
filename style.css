@@ -120,6 +120,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 4px; }
 .paper h3 a { color: inherit; }
 .paper h3 a:hover { color: var(--accent); }
 .authors { color: var(--soft); font-size: 15px; }
+.authors strong { white-space: nowrap; }
 .paper-detail { display: grid; grid-template-columns: 37% 1fr; gap: 4.5%; align-items: center; margin-top: 21px; }
 .zoom { display: block; cursor: zoom-in; border-radius: 5px; }
 .paper .zoom { background: #fff; border: 1px solid var(--rule); padding: 9px; }
